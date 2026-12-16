@@ -1,6 +1,8 @@
 # UK Sole Trader AI Prompt Pack (58 prompts)
 
-General information and drafting aids only. Not tax, legal or financial advice. Always check current rules on GOV.UK and with a qualified accountant or solicitor before acting. Do not paste client personal data, UTRs or bank details into an AI tool.
+General information only, not legal, tax or financial advice. Check current rules at https://www.gov.uk.
+
+Extra guidance: General information and drafting aids only. Not tax, legal or financial advice. Always check current rules on GOV.UK and with a qualified accountant or solicitor before acting. Do not paste client personal data, UTRs or bank details into an AI tool.
 
 ## Invoicing and getting paid
 
